@@ -94,7 +94,7 @@ mvn dependency:resolve
 mvn clean
 ```
 
-### 3. Create the Java source file
+### 3. Create the Java source file:
 
 ```bash
 nano src/main/java/lab/SchedulingExperiment.java
