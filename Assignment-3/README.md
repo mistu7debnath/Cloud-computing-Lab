@@ -6,7 +6,7 @@
 ## Objective:
 To create and configure different network topologies using Mininet and verify communication between the virtual network nodes.
 
-## Requirements
+## Requirements:
 - Ubuntu Linux Virtual Machine
 - Oracle VirtualBox
 - Mininet
